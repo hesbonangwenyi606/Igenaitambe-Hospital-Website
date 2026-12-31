@@ -126,9 +126,11 @@ body{font-size:16px;line-height:1.65;color:var(--ink)}
 .health-browse span{font-size:27px;line-height:15px}
 .topic-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .topic-card{border:0;border-radius:27px;overflow:hidden;box-shadow:0 12px 22px #153d5b18;display:flex;flex-direction:column}
-.topic-art{height:auto;aspect-ratio:2.28/1;display:block;position:relative;isolation:isolate}
+.topic-art{height:auto;aspect-ratio:16/9;display:block;position:relative;isolation:isolate}
 .topic-number{left:17px;top:16px;min-width:44px;height:44px;padding:0 10px;display:grid;place-items:center;border-radius:17px;background:#07845d;color:#fff;font-size:17px;font-weight:700;letter-spacing:0}
 .topic-photo{position:absolute;z-index:0;inset:0;width:100%;height:100%;min-width:100%;min-height:100%;object-fit:cover;object-position:center;display:block}
+.topic-sun .topic-photo{object-position:center 38%}
+.topic-blue .topic-photo{object-position:center 50%}
 .topic-number{z-index:1}
 .topic-sun .topic-photo{background-image:linear-gradient(0deg,#1b3c3515,#1b3c3500),url('/images/health-wellbeing.jpg')}
 .topic-green .topic-photo{background-image:linear-gradient(0deg,#1b3c3515,#1b3c3500),url('/images/health-prevention.jpg')}
@@ -138,7 +140,7 @@ body{font-size:16px;line-height:1.65;color:var(--ink)}
 .topic-copy h3{font-family:Arial,Helvetica,sans-serif;font-size:clamp(20px,1.55vw,27px);font-weight:700;line-height:1.18;letter-spacing:-.025em;color:#153d5b;max-width:none;margin:0 0 16px}
 .topic-copy .topic-more{position:static;align-self:flex-end;margin-top:auto;display:inline-flex;align-items:center;gap:12px;border-radius:999px;background:#07845d;color:#fff;padding:10px 17px;font-size:14px;font-weight:700}
 .topic-copy .topic-more span{font-size:25px;line-height:14px}
-@media(max-width:760px){.health-heading{grid-template-columns:1fr;gap:22px;padding:0}.health-heading .heading-aside{padding-left:17px}.health-heading .heading-aside p{font-size:17px}.topic-grid{grid-template-columns:1fr;gap:18px}.topic-art{aspect-ratio:2/1}.topic-copy{min-height:185px}.topic-copy h3{font-size:24px}}
+@media(max-width:760px){.health-heading{grid-template-columns:1fr;gap:22px;padding:0}.health-heading .heading-aside{padding-left:17px}.health-heading .heading-aside p{font-size:17px}.topic-grid{grid-template-columns:1fr;gap:18px}.topic-art{aspect-ratio:16/10}.topic-copy{min-height:185px}.topic-copy h3{font-size:24px}}
 
 /* Gentle homepage entrance motion */
 @keyframes home-rise-in{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}

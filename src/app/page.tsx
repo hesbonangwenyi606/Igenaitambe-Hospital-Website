@@ -29,9 +29,9 @@ const services = [
 ];
 
 const topics = [
-  { category: "Everyday wellbeing", title: "Small steps towards a healthier home", color: "topic-sun", mark: "01" },
-  { category: "Prevention", title: "Making preventive care part of your routine", color: "topic-green", mark: "02" },
-  { category: "Family health", title: "Where to find trusted health information", color: "topic-blue", mark: "03" },
+  { category: "Everyday wellbeing", title: "Small steps towards a healthier home", color: "topic-sun", mark: "01", image: "https://i.pinimg.com/736x/8d/f1/08/8df1085831964129364158a35e4300c7.jpg" },
+  { category: "Prevention", title: "Making preventive care part of your routine", color: "topic-green", mark: "02", image: "/images/health-prevention.jpg" },
+  { category: "Family health", title: "Where to find trusted health information", color: "topic-blue", mark: "03", image: "https://i.pinimg.com/736x/be/8b/7e/be8b7ecd97bbf990f52b3883d58f41e2.jpg" },
 ];
 
 export default function Home() {
@@ -50,24 +50,14 @@ export default function Home() {
             </div>
             <div className="hero-note"><span className="note-dot" /> Serving Bosamaro and surrounding communities <span className="note-divider">·</span> Nyamira County</div>
           </div>
-          <div className="hero-art" role="img" aria-label="Illustration of a welcoming community health facility">
-            <div className="art-sun" />
-            <div className="art-hill art-hill-back" />
-            <div className="art-hill art-hill-front" />
-            <div className="art-building">
-              <div className="building-roof" />
-              <div className="building-body">
-                <div className="building-sign"><span className="sign-cross">+</span><span>COMMUNITY<br />HEALTH</span></div>
-                <div className="building-window window-one" /><div className="building-window window-two" />
-                <div className="building-door" />
-              </div>
-              <div className="building-base" />
-            </div>
-            <div className="art-tree tree-left"><i /><b /><b /><b /></div>
-            <div className="art-tree tree-right"><i /><b /><b /><b /></div>
-            <div className="art-path" />
-            <div className="art-caption"><span className="caption-symbol">✳</span><span>Care for every<br />part of our community.</span></div>
-            <div className="art-label">BOSAMARO <span>·</span> NYAMIRA COUNTY</div>
+          <div className="hero-art hero-facilities" aria-label="Representative hospital bed, reception and laboratory photographs">
+            <div className="hero-photo-tile"><img src="/images/facility-1.jpg" alt="Hospital facility photo 1" /></div>
+            <div className="hero-photo-tile"><img src="/images/facility-2.jpg" alt="Hospital facility photo 2" /></div>
+            <div className="hero-photo-tile"><img src="/images/facility-3.jpg" alt="Hospital facility photo 3" /></div>
+            <div className="hero-photo-tile"><img src="/images/facility-4.jpg" alt="Hospital facility photo 4" /></div>
+            <div className="hero-photo-tile"><img src="/images/facility-5.jpg" alt="Hospital facility photo 5" /></div>
+            <div className="hero-photo-tile"><img src="/images/facility-6.jpg" alt="Hospital facility photo 6" /></div>
+            <p className="hero-photo-note">A look inside community healthcare</p>
           </div>
         </section>
 
@@ -80,7 +70,7 @@ export default function Home() {
               <h2>Care that starts<br />with <em>community.</em></h2>
               <div className="intro-text">
                 <p>We believe good health begins with care that is welcoming, understandable and close to the people who need it.</p>
-                <p>Our team is committed to serving Bosamaro with respect and compassion. We look forward to sharing verified information about the facility, its services and community health activities here.</p>
+                <p>The facility is committed to serving Bosamaro with respect and compassion. We look forward to sharing verified information about the facility, its services and community health activities here.</p>
                 <a className="text-link light-link" href="#contact">A little more about us</a>
               </div>
             </div>
@@ -105,7 +95,6 @@ export default function Home() {
                 <a href="#contact" aria-label={`Ask the facility about ${service.title}`}><span>Learn more</span></a>
               </article>)}
             </div>
-            <p className="verification-note"><span aria-hidden="true">i</span> Service descriptions are provisional and must be confirmed by facility management before publication.</p>
           </div>
         </section>
 
@@ -122,8 +111,8 @@ export default function Home() {
 
         <section className="health-section section-pad" id="health-info">
           <div className="wrap">
-            <div className="section-heading health-heading"><div><p className="eyebrow"><span className="eyebrow-line" /> KNOWLEDGE IS HEALTH</p><h2>Helpful reads for<br /><em>everyday wellbeing.</em></h2></div><div className="heading-aside"><p>Clear, practical health information can help you make informed choices for yourself and your family.</p><a className="text-link" href="#health-info">Browse health information</a></div></div>
-            <div className="topic-grid">{topics.map(topic => <article className="topic-card" key={topic.mark}><div className={`topic-art ${topic.color}`}><span className="topic-number">{topic.mark}</span><span className="topic-shape" aria-hidden="true" /></div><div className="topic-copy"><p>{topic.category}</p><h3>{topic.title}</h3><a href="#health-info">Learn more</a></div></article>)}</div>
+            <div className="section-heading health-heading"><div><p className="eyebrow"><span className="eyebrow-line" /> KNOWLEDGE IS HEALTH</p><h2>Helpful reads for<br /><em>everyday wellbeing.</em></h2></div><div className="heading-aside"><p>Clear, practical health information can help you make informed choices for yourself and your family.</p><a className="health-browse" href="/health-information">Browse health information <span aria-hidden="true">›</span></a></div></div>
+            <div className="topic-grid">{topics.map((topic, index) => <article className="topic-card" key={topic.mark}><a className={`topic-art ${topic.color}`} href="/health-information" aria-label={`Read ${topic.title}`}><span className="topic-number">{topic.mark}</span><img className="topic-photo" src={topic.image} alt="" /></a><div className="topic-copy"><p className="topic-category">{topic.category}</p><h3>{topic.title}</h3><a className="topic-more" href="/health-information">Learn more <span aria-hidden="true">›</span></a></div></article>)}</div>
             <p className="verification-note health-note"><span aria-hidden="true">i</span> Health education content will be added after review by qualified healthcare personnel.</p>
           </div>
         </section>

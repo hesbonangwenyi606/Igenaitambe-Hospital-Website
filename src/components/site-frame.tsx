@@ -2,7 +2,7 @@
 
 const nav = [
   ["Home", "/"], ["About us", "/about"], ["Our services", "/services"],
-  ["Our team", "/team"], ["News & updates", "/news"],
+  ["News & updates", "/news"],
   ["Health information", "/health-information"],
 ];
 
@@ -40,7 +40,6 @@ export function SiteFooter() {
         <h2>Explore</h2>
         <a href="/about"><FooterIcon name="home" />About the facility</a>
         <a href="/services"><FooterIcon name="services" />Our services</a>
-        <a href="/team"><FooterIcon name="team" />Our team</a>
         <a href="/news"><FooterIcon name="news" />News &amp; updates</a>
       </nav>
       <nav className="footer-link-column" aria-label="Resources">

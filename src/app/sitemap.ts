@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-const paths = ["/", "/about", "/services", "/team", "/news", "/health-information", "/contact", "/privacy", "/accessibility"];
+const paths = ["/", "/about", "/services", "/news", "/health-information", "/contact", "/privacy", "/accessibility"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const origin = process.env.NEXT_PUBLIC_SITE_URL;

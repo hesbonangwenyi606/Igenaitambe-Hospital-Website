@@ -4,10 +4,10 @@ import { useEffect, useRef, useState } from "react";
 
 const stats = [
   { value: 19, suffix: "+", label: "Years of community service", tone: "impact-green", icon: "calendar" },
-  { value: 50_000, suffix: "+", label: "Patients served", tone: "impact-blue", icon: "patients" },
   { value: 12, suffix: "+", label: "Healthcare professionals", tone: "impact-green", icon: "professional" },
   { value: 10, suffix: "+", label: "Healthcare service areas", tone: "impact-green", icon: "care" },
   { value: 5, suffix: "+", label: "Communities reached", tone: "impact-blue", icon: "community" },
+  { value: 100_000, suffix: "+", label: "Patients served", tone: "impact-blue", icon: "patients" },
 ] as const;
 
 function ImpactIcon({ name }: { name: (typeof stats)[number]["icon"] }) {
